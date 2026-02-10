@@ -1,0 +1,55 @@
+.app {
+    background: url('./assets/bg.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    background-attachment: fixed;
+    z-index: 10;
+}
+
+header {
+    padding: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.main-header {
+    height: 30vh;
+    width: 85vw;
+    align-items: flex-end;
+    position: relative;
+    z-index: 1;
+}
+
+.header-buttons {
+    width: 30%;
+    display: flex;
+    justify-content: space-around;
+}
+
+.header-buttons button {
+    margin-right: 20px;
+    margin-left: 20px;
+}
+
+.main{
+    display: flex;
+    flex-direction: row;
+    padding: 0;
+}
+
+.events-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center ;
+}
+
+.events-container h2{
+    width: 100%;
+    text-align: center;
+    color: white;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
